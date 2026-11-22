@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — CosmoVault</title>
+  <style>
+    :root {
+      --bg: #0c0e14;
+      --card: #151926;
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #f3f5fa;
+      --muted: #9aa5bc;
+      --accent: #ec72a8;
+      --accent2: #8b5cf6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 24px 16px 60px;
+      background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    .top {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; flex-wrap: wrap; margin-bottom: 20px;
+    }
+    .brand { font-size: 20px; font-weight: 800; letter-spacing: 0.2px; }
+    .brand span {
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .lang-switch { display: flex; gap: 6px; }
+    .lang-btn {
+      background: var(--card); color: var(--muted);
+      border: 1px solid var(--border); border-radius: 999px;
+      padding: 6px 14px; font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .lang-btn.active {
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      color: #fff; border-color: transparent;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 18px; padding: 24px 22px;
+    }
+    h1 { margin: 0 0 6px; font-size: 24px; }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 22px; }
+    h2 { margin: 24px 0 8px; font-size: 17px; color: #f7b2d1; }
+    p, li { color: #dbe2f0; font-size: 15px; }
+    ul { padding-left: 20px; margin: 8px 0 14px; }
+    a { color: var(--accent); }
+    .hidden { display: none; }
+    footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 22px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand"><span>CosmoVault</span> • Legal</div>
+      <div class="lang-switch">
+        <button id="btnEn" class="lang-btn active" type="button">English</button>
+        <button id="btnUk" class="lang-btn" type="button">Українська</button>
+      </div>
+    </div>
+
+    <main id="contentEn" class="card">
+      <h1>Privacy Policy</h1>
+      <div class="meta">Effective date: November 22, 2026 • Package: <code>com.cosmovault.app</code></div>
+
+      <p>CosmoVault ("the App") is an offline-first beauty and salon inventory tracker. Your privacy is fundamental to how the App is designed: <strong>we do not operate user accounts, analytics trackers, or cloud servers that collect your personal data.</strong></p>
+
+      <h2>1. Data Stored on Your Device</h2>
+      <p>All inventory entries you create — including product names, brands, shades, barcodes, batch/lot numbers, expiry and PAO dates, stock quantities, working solution timers, prices, usage logs, and product photos — are stored strictly locally on your device in an internal browser/app database (IndexedDB). We have no access to this data.</p>
+
+      <h2>2. Camera and Photos</h2>
+      <p>The App requests optional <strong>Camera</strong> permission solely for features you initiate:</p>
+      <ul>
+        <li><strong>Barcode scanning:</strong> processed locally on your device to read EAN/UPC codes.</li>
+        <li><strong>Expiry date scanning (OCR):</strong> processed 100% locally on your device using embedded offline OCR models. Images captured for OCR are not uploaded to any server.</li>
+        <li><strong>Product photos:</strong> photos you capture or select are compressed and saved locally inside the App's database.</li>
+      </ul>
+
+      <h2>3. Voice Assistant</h2>
+      <p>When you tap the voice input button, the App delegates speech recognition to your device's built-in Android Speech Recognition service via a standard system intent. CosmoVault does not request direct microphone recording permissions and does not record, store, or transmit raw audio files. Only the resulting recognized text is parsed locally on your device to pre-fill an inventory confirmation dialog.</p>
+
+      <h2>4. Optional Online Lookups (Third-Party Public APIs)</h2>
+      <p>The App works fully offline. Network requests are made only when you explicitly trigger one of the following optional actions:</p>
+      <ul>
+        <li><strong>Barcode lookup:</strong> if a barcode is not found in your local library, the App queries the public <a href="https://world.openbeautyfacts.org/" target="_blank" rel="noopener">Open Beauty Facts</a> API with the barcode number to retrieve public product metadata.</li>
+        <li><strong>Open-source photo search:</strong> when you tap "Open sources" to find a product image, the App sends your search keywords to <a href="https://world.openbeautyfacts.org/" target="_blank" rel="noopener">Open Beauty Facts</a> and <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a> to display public images.</li>
+      </ul>
+      <p>These queries contain only the barcode or search text you enter and do not include your name, device identifiers, or inventory records.</p>
+
+      <h2>5. Local Notifications</h2>
+      <p>If enabled, the App uses the Android <strong>Notifications</strong> permission exclusively to schedule local on-device reminders for upcoming product expiration dates and working solution replacements. No remote push servers or device tokens are used.</p>
+
+      <h2>6. Backup, Export, and Data Deletion</h2>
+      <p>You have complete control over your data at all times:</p>
+      <ul>
+        <li><strong>Export &amp; Backup:</strong> you may manually export your inventory to an Excel (<code>.xlsx</code>) spreadsheet or a JSON backup file using your device's standard share/save menu.</li>
+        <li><strong>Deletion:</strong> you can erase all stored records at any time via <em>Settings → Clear database</em>, or by uninstalling the App from your device.</li>
+      </ul>
+
+      <h2>7. Children's Privacy</h2>
+      <p>CosmoVault is a general-purpose inventory utility and is not directed at children under the age of 13. We do not knowingly collect personal information from anyone, including children.</p>
+
+      <h2>8. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy if new features are added to the App. Any changes will be posted on this page with an updated effective date.</p>
+
+      <h2>9. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, please contact the developer at: <a href="mailto:VeZUviy.studio@gmail.com">VeZUviy.studio@gmail.com</a>.</p>
+    </main>
+
+    <main id="contentUk" class="card hidden">
+      <h1>Політика конфіденційності</h1>
+      <div class="meta">Дата набрання чинності: 22 листопада 2026 р. • Пакет: <code>com.cosmovault.app</code></div>
+
+      <p>CosmoVault («Додаток») — це офлайн-додаток для обліку косметики, термінів придатності та салонних запасів. Приватність закладена в основу архітектури: <strong>ми не використовуємо облікові записи, трекери аналітики чи власні сервери для збору ваших персональних даних.</strong></p>
+
+      <h2>1. Дані, що зберігаються на пристрої</h2>
+      <p>Усі записи, які ви створюєте (назви засобів, бренди, відтінки, штрихкоди, номери партій, дати EXP та PAO, залишки, таймери робочих розчинів, ціни, історія списань та фото флаконів), зберігаються виключно локально на вашому пристрої в базі даних додатку (IndexedDB). Розробник не має доступу до цих даних.</p>
+
+      <h2>2. Камера та фотографії</h2>
+      <p>Додаток запитує необовʼязковий дозвіл на <strong>Камеру</strong> лише для функцій, які запускаєте ви самі:</p>
+      <ul>
+        <li><strong>Сканування штрихкодів:</strong> виконується локально на пристрої для зчитування кодів EAN/UPC.</li>
+        <li><strong>Сканування дат придатності (OCR):</strong> виконується на 100% локально за допомогою вбудованої офлайн-моделі OCR. Кадри не надсилаються на жодні сервери.</li>
+        <li><strong>Фото засобів:</strong> зроблені або обрані вами фото стискаються й зберігаються лише локально в базі додатку.</li>
+      </ul>
+
+      <h2>3. Голосовий помічник</h2>
+      <p>При натисканні кнопки голосового вводу Додаток передає розпізнавання мовлення вбудованій системній службі Android (через стандартний системний запит). CosmoVault не запитує прямий дозвіл на запис із мікрофона та не зберігає й не передає аудіозаписи. Отриманий текст обробляється локально для підготовки вікна підтвердження.</p>
+
+      <h2>4. Необовʼязковий онлайн-пошук (публічні API)</h2>
+      <p>Додаток повністю працює без інтернету. Мережеві запити виконуються лише за вашою явною дією:</p>
+      <ul>
+        <li><strong>Пошук за штрихкодом:</strong> якщо код відсутній у локальній базі, Додаток звертається до публічного API <a href="https://world.openbeautyfacts.org/" target="_blank" rel="noopener">Open Beauty Facts</a> для отримання опису товару.</li>
+        <li><strong>Пошук фото з відкритих джерел:</strong> при натисканні «З відкритих джерел» пошуковий запит надсилається до <a href="https://world.openbeautyfacts.org/" target="_blank" rel="noopener">Open Beauty Facts</a> та <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a> для показу публічних зображень.</li>
+      </ul>
+      <p>Такі запити містять лише штрихкод або текст пошуку і не передають жодних особистих даних чи ідентифікаторів пристрою.</p>
+
+      <h2>5. Локальні сповіщення</h2>
+      <p>За вашої згоди Додаток використовує дозвіл на <strong>Сповіщення</strong> виключно для планування локальних нагадувань на пристрої про наближення термінів придатності та заміни робочих розчинів. Віддалені push-сервери не використовуються.</p>
+
+      <h2>6. Бекап, експорт та видалення даних</h2>
+      <p>Ви маєте повний контроль над своїми даними:</p>
+      <ul>
+        <li><strong>Експорт та бекап:</strong> ви можете вручну вивантажити ревізію в таблицю Excel (<code>.xlsx</code>) або зберегти JSON-бекап через стандартне меню Android.</li>
+        <li><strong>Видалення:</strong> усі дані можна повністю очистити будь-коли в меню <em>Налаштування → Очистити базу</em> або видаливши Додаток із пристрою.</li>
+      </ul>
+
+      <h2>7. Конфіденційність дітей</h2>
+      <p>CosmoVault є утилітою загального призначення і не орієнтований на дітей віком до 13 років. Ми свідомо не збираємо персональні дані жодних користувачів, включно з дітьми.</p>
+
+      <h2>8. Зміни до Політики</h2>
+      <p>Ми можемо оновлювати цю Політику конфіденційності у разі додавання нових функцій. Актуальна версія завжди публікується на цій сторінці із зазначенням дати оновлення.</p>
+
+      <h2>9. Контакти</h2>
+      <p>Якщо у вас є запитання щодо цієї Політики конфіденційності, звертайтеся до розробника: <a href="mailto:VeZUviy.studio@gmail.com">VeZUviy.studio@gmail.com</a>.</p>
+    </main>
+
+    <footer>© 2026 CosmoVault</footer>
+  </div>
+
+  <script>
+    const btnEn = document.getElementById('btnEn');
+    const btnUk = document.getElementById('btnUk');
+    const cEn = document.getElementById('contentEn');
+    const cUk = document.getElementById('contentUk');
+    function setLang(l) {
+      const uk = l === 'uk';
+      cEn.classList.toggle('hidden', uk);
+      cUk.classList.toggle('hidden', !uk);
+      btnEn.classList.toggle('active', !uk);
+      btnUk.classList.toggle('active', uk);
+      document.documentElement.lang = l;
+    }
+    btnEn.onclick = () => setLang('en');
+    btnUk.onclick = () => setLang('uk');
+    if (location.hash === '#uk') setLang('uk');
+  </script>
+</body>
+</html>
